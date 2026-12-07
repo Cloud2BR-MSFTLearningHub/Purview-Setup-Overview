@@ -36,8 +36,8 @@ classify and protect sensitive information, reduce oversharing, and retain evide
 | I need to | Microsoft Purview capability | Guide |
 | --- | --- | --- |
 | Establish ownership and least-privilege administration | Governance and role-based access control (RBAC) | [Governance and roles](docs/foundation/governance-and-roles.md) |
-| Discover, organize, and govern enterprise data | Data Map and collections | [Data map and collections](docs/foundation/data-map-and-collections.md) |
-| Connect a data store and scan metadata | Data source onboarding and scanning | [Data sources and scanning](docs/foundation/data-sources-and-scanning.md) |
+| Plan governance transition for existing deployments | Data Map and collections (retiring) | [Data map and collections](docs/foundation/data-map-and-collections.md) |
+| Review existing Data Map scanning | Data source onboarding and scanning (retiring) | [Data sources and scanning](docs/foundation/data-sources-and-scanning.md) |
 | Classify, mark, encrypt, or control sensitive content | Sensitivity labels | [Sensitivity labels](docs/protection/sensitivity-labels.md) |
 | Detect or reduce unsafe sharing | Data loss prevention (DLP) | [Data loss prevention](docs/protection/data-loss-prevention.md) |
 | Preserve investigation and legal evidence | Audit and electronic discovery (eDiscovery) | [Audit and eDiscovery](docs/protection/audit-and-ediscovery.md) |
@@ -48,7 +48,7 @@ classify and protect sensitive information, reduce oversharing, and retain evide
 
 1. Inventory sensitive data, business processes, regulatory obligations, owners, and data locations.
 2. Confirm licensing, supported workloads, data residency, administrative roles, and logging requirements.
-3. Build a limited pilot with one source, classification, protection control, and documented success criteria.
+3. Build a limited pilot with a supported location, classification, protection control, and documented success criteria.
 4. Use simulation or audit mode for data loss prevention policies; review matches, user impact, and exceptions.
 5. Expand only after accountable owners approve results, support procedures, rollback, and ongoing evidence collection.
 

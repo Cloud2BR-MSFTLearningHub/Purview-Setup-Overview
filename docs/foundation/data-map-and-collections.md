@@ -30,11 +30,10 @@ The Microsoft Purview Data Map is the foundation for data discovery and governan
 
 ## Why it matters
 
-The Data Map is the shared source of truth that every other governance capability
-reads from. Search, catalog discovery, access policies, and automatic labeling in
-the data estate all depend on the assets, classifications, and relationships the
-Data Map holds. If the map is incomplete or poorly organized, downstream
-governance is unreliable, and consumers fall back to shadow copies of data. A
+The Data Map supports catalog discovery and other connected governance
+capabilities through its assets, classifications, and relationships. It is not a
+prerequisite for every Purview security and compliance solution. If the map is
+incomplete or poorly organized, catalog governance can be unreliable. A
 well-modeled map, by contrast, lets people find and understand data quickly and
 lets owners apply policy consistently.
 

@@ -25,9 +25,9 @@ Onboard only data sources that support a documented governance, protection, or c
 
 ## Why it matters
 
-Scanning is how Purview learns what data you actually have. Until a source is
-onboarded and scanned, its assets, schema, and sensitive fields are invisible to
-governance, and any policy that depends on classification cannot act on that data.
+Data Map scanning discovers supported source assets, schemas, and classifications.
+Other Purview security and compliance solutions have their own supported
+locations and discovery mechanisms; they do not universally require a Data Map scan.
 At the same time, scanning is not free: it consumes capacity, touches credentials
 and network paths, and produces metadata that someone must own and consume. The
 goal is therefore deliberate coverage, connecting the sources that serve a defined

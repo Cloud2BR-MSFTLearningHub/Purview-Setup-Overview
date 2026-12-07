@@ -29,11 +29,11 @@ Use this checklist for each Purview rollout. A selected item should have recorde
 - [ ] Define data owners, compliance obligations, regulatory scope, and escalation paths.
 - [ ] Design role-based access control (RBAC), administrative units, and approval boundaries.
 - [ ] Inventory high-value data stores, business processes, and data residency requirements.
-- [ ] Plan Data Map collections, governance domains, retention, and cost ownership.
+- [ ] Plan governance transition, supported discovery locations, retention, and cost ownership.
 
 ## Pilot
 
-- [ ] Onboard one representative source and validate metadata, classification, and access.
+- [ ] Pilot a representative supported location and validate discovery, classification, and access for the selected solution.
 - [ ] Publish one sensitivity label to a pilot group and test user, mobile, and guest impact.
 - [ ] Deploy one data loss prevention (DLP) policy in simulation or audit mode.
 - [ ] Confirm audit logging, alerts, activity explorer, and evidence collection.

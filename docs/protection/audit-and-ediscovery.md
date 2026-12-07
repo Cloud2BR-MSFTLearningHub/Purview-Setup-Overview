@@ -40,10 +40,12 @@ hold decisions made months earlier.
 
 ## How the tiers differ
 
-Audit (Standard) is on by default and retains records for 180 days, which covers
-many routine investigations. Audit (Premium) extends retention to a year for key
-workloads, adds configurable retention policies and longer retention with an
-add-on, and surfaces higher-value insights such as which mail items were accessed.
+Audit (Standard) generally retains records generated on or after October 17, 2023
+for 180 days. Audit (Premium) retains supported Exchange, SharePoint, OneDrive,
+and Entra records for one year by default when the user generating them has the
+required license; other records generally default to 180 days. Premium adds
+configurable retention and longer retention with an add-on, and surfaces
+higher-value insights such as which mail items were accessed.
 Choose the tier based on how far back your investigations and regulations require
 you to look, and remember that retention changes are not retroactive.
 
@@ -54,10 +56,11 @@ The unified audit log captures thousands of user and administrator operations ac
 | Capability | Audit (Standard) | Audit (Premium) |
 | --- | --- | --- |
 | Enabled by default and searchable | Yes | Yes |
-| Default retention | 180 days | One year for supported workloads |
+| Default retention | 180 days for records generated on or after October 17, 2023 | One year for specified workloads and licensed users; generally 180 days for other records |
 | Extended retention | Not available | Up to 10 years with add-on license |
 | Retention policies and intelligent insights | Not available | Available |
 
+See [audit retention policy and licensing details](https://learn.microsoft.com/en-us/purview/audit-log-retention-policies), including historical records and guest users.
 ## Set up audit and eDiscovery
 
 1. In the Microsoft Purview portal, confirm the audit solution is enabled, review the Audit Standard or Premium retention requirement, and verify licensing for the required investigation window.
