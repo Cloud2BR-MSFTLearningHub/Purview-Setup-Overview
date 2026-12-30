@@ -30,8 +30,10 @@ markdown_extensions:
   - pymdownx.tasklist:
       custom_checkbox: true
 extra_css:
+  - assets/css/translation.css
   - assets/css/custom.css
 extra_javascript:
+  - assets/js/translation.js
   - assets/js/logo-link.js
   - assets/js/external-links.js
 extra:
